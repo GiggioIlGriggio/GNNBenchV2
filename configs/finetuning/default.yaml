@@ -1,0 +1,10 @@
+# Default fine-tuning configuration
+# Maps to src.configs.finetuning_config.FinetuningConfig
+
+enabled: false
+checkpoint_path: ""
+checkpoint_variant: best
+checkpoint_fold: 0
+frozen_layers: []
+lr_groups: {}
+epochs: 50
